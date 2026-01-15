@@ -12,7 +12,5 @@ BSc in Computer Science / Statistics @ University of Alexandria • 2 years expe
 
 ## 📫 Connect with Me
 
-📧 [mohamedelsayed20258@gmail.com](mailto:mohamedelsayed20258@gmail.com)
-
 💼 Open to freelance projects and full-time opportunities
 
