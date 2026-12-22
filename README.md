@@ -1,16 +1,158 @@
-# Hi, I'm Mohamed Elsayed 👋
+# Hi, I'm a Software Engineer 👋
 
-Full-Stack TypeScript Developer specializing in **Next.js** & **NestJS**
+### Backend Engineering · Full-Stack Development · AI Applications
 
-BSc in Computer Science / Statistics @ University of Alexandria • 2 years experience • Open to remote opportunities
+I'm a software engineer based in Egypt, with an academic background in **Statistics and Computer Science**.
+
+I focus on building backend-heavy applications, full-stack products, and practical AI-powered systems. I enjoy working across the entire engineering lifecycle — from designing databases and APIs to implementing business logic, background processing, third-party integrations, and deployment.
+
+I'm particularly interested in **backend architecture, system design, distributed systems, and AI engineering**.
+
 ---
 
-## 🛠️ My Tech Stack
+## Tech Stack
 
-<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" /> <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /> <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" /> <img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" /> <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" /> <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" /> <img alt="Prisma" src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
- <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" /> <img alt="TanStack Query" src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" /> <img alt="Zustand" src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" /> <img alt="Zod" src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" /> <img alt="Express" src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /> <img alt="Jest" src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" /> <img alt="Git" src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+**Frontend**
+- JavaScript, TypeScript
+- React, Next.js
+- TanStack Query, Zustand
+- Tailwind CSS
 
-## 📫 Connect with Me
+**Backend**
+- Python, FastAPI
+- Node.js, NestJS
+- REST APIs, GraphQL
+- SQLAlchemy, Prisma
 
-💼 Open to freelance projects and full-time opportunities
+**Databases & Infrastructure**
+- PostgreSQL, MongoDB
+- Docker, Docker Compose
+- AWS S3, AWS Bedrock
+- Inngest, Vercel
 
+**AI Engineering**
+- OpenAI API, Google Gemini
+- RAG and Vector Embeddings
+- LangGraph, MCP
+- AI Agents and Tool Calling
+- AI-powered background workflows
+
+**Engineering Practices**
+- API and database design
+- Authentication and authorization
+- Background jobs and asynchronous processing
+- Idempotency, retries, and failure handling
+- Payment integrations and webhooks
+- Full-text search and database indexing
+
+---
+
+## Featured Projects
+
+### 1. Ontario Pharmacy Finder — Production Platform
+
+A pharmacy management and workforce platform built to support pharmacy owners, pharmacists, staff, and patients.
+
+**Key features**
+- Pharmacy onboarding, document submission, and multi-stage administrative approval.
+- Subscription management, role-based access, and team management.
+- Shift marketplace with pharmacist qualification matching, notifications, applications, and messaging.
+- Pharmacy compliance workflows, regulatory incident reporting, and audit logging.
+- Automated compliance PDF generation and NIDR incident-reporting integration.
+
+**Focus:** Complex business workflows, permissions, integrations, and production software.
+
+[Visit Ontario Pharmacy Finder](https://www.ontariopharmacyfinder.ca)
+
+### 2. Playground — Backend & System Design Lab
+
+A multi-service engineering playground where I experiment with backend architecture, distributed workflows, databases, and AI integrations.
+
+**Architecture:** Next.js, NestJS, FastAPI, PostgreSQL, and Docker Compose.
+
+**Key features**
+- E-commerce workflows covering carts, checkout, inventory, refunds, and flash sales.
+- Idempotent operations and business-rule enforcement.
+- PostgreSQL full-text search and trigram search using GIN indexes.
+- Real-time communication with Socket.IO.
+- MCP shopping assistant with tools for interacting with application data.
+- AI integrations with OpenAI and AWS Bedrock.
+
+**Focus:** Backend architecture, database performance, API design, and practical system design.
+
+[View Playground on GitHub](https://github.com/MohamedElsayed002/playground)
+
+### 3. A&M Tours — Freelance Travel Platform
+
+A multilingual travel and booking platform developed for a real client.
+
+**Key features**
+- Multilingual experience supporting English, Arabic, Russian, and Italian.
+- Tour discovery and booking workflows.
+- Payment integration with MPGS and payment webhook handling.
+- Admin functionality and booking lifecycle management.
+- RAG-powered travel assistant using embeddings, metadata filtering, and streaming AI responses.
+
+**Stack:** Next.js, TypeScript, Prisma, MongoDB, OpenAI, and Vercel AI SDK.
+
+**Focus:** Delivering a real client project, payment workflows, multilingual applications, and AI integration.
+
+[Visit Website](https://anmtours.com)
+
+### 4. Voice Lab — AI Voice Generation Platform
+
+An AI voice-generation platform built to explore modular provider integrations and reliable asynchronous processing.
+
+**Key features**
+- Multiple text-to-speech providers: OpenAI, ElevenLabs, and Chatterbox.
+- Modular provider architecture for preset and custom voice workflows.
+- Background audio generation using Inngest.
+- Generation status tracking, idempotency, retries, and worker concurrency controls.
+- Audio storage and retrieval using AWS S3.
+- Authentication and user-specific generation history.
+
+**Stack:** Next.js, FastAPI, Python, PostgreSQL, SQLAlchemy, Inngest, and AWS S3.
+
+**Focus:** AI infrastructure, provider abstraction, asynchronous processing, and backend reliability.
+
+[View Voice Lab on GitHub](https://github.com/MohamedElsayed002/voice-lab)
+
+### 5. CareerCast AI — AI Career Assistant
+
+An AI-powered career platform that helps users create professional content and improve their job applications.
+
+**Key features**
+- AI podcast generation with scripts, audio, and downloadable PDF summaries.
+- CV analysis and review against job descriptions.
+- Job application tailoring and cover-letter generation.
+- Background processing for long-running AI workflows.
+- OpenAI and Gemini integrations.
+- Authentication, user subscriptions, and protected user resources.
+
+**Stack:** Next.js, TypeScript, PostgreSQL, Prisma, OpenAI, Gemini, and Inngest.
+
+**Focus:** Building complete AI products, integrating multiple AI providers, and orchestrating long-running workflows.
+
+[Try CareerCast AI](https://careercast.vercel.app) · [View on GitHub](https://github.com/MohamedElsayed002/careercast-ai)
+
+---
+
+## What I'm Currently Learning
+
+I'm continuously improving my understanding of:
+
+- System design and distributed systems.
+- Database internals, transactions, and consistency.
+- Reliable asynchronous processing and event-driven architecture.
+- AI agents, context engineering, and AI application infrastructure.
+- Cloud architecture, observability, and production reliability.
+
+I believe good engineering is not just about making features work. It's about understanding the trade-offs, designing for failure, and building systems that remain maintainable as they grow.
+
+---
+
+## Let's Connect
+
+I'm interested in collaborating with engineers, building useful products, and solving challenging software engineering problems.
+
+Feel free to explore my repositories and projects!
